@@ -1,0 +1,36 @@
+# Gradle / Android Studio
+*.iml
+.gradle/
+/local.properties
+local.properties
+.kotlin/
+
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/
+
+.DS_Store
+/build/
+build/
+app/build/
+/captures/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores / signing — never commit these
+*.jks
+*.keystore
+keystore.properties
+
+# Build outputs
+*.apk
+*.ap_
+*.aab
+
+# Logs
+*.log
